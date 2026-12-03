@@ -80,10 +80,10 @@ void initialize() {
 
   // Autonomous Selector using LLEMU
   ez::as::auton_selector.autons_add({
-      {"Alliance Goal on Right", red_rightRightMid},
-      {"Skills 3", skills_attempt3_entire},
-      {"Quadrant Line Pin Auton 1 \n Goal';/ on Right", red_rightRightMid},
+      {"Quadrant Line Pin Auton 2 \n alliance Goal on Left", blue_leftMid},
+      {"Quadrant Line Pin Auton 1 \n alliance Goal on Right", red_rightRightMid},
       {"Quadrant Line Pin Auton 2 \n Goal on Left", blue_leftMid},
+      {"Skills 3", skills_attempt3_entire},
       {"Center Pin Auton 3 \n Goal on Right", red_rightRightMid},
       {"Cetner Pin Auton 4 \n Goal on Left", blue_leftMid},
       {"Right Just Preload", right_JustPreload},
