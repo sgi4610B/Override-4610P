@@ -1977,3 +1977,24 @@ void skills_attempt3_entire(){
   skills_attempt3_end();
 
 }
+
+void W_Mill(){
+
+  chassis.pid_drive_set(-8, 120);
+  chassis.pid_wait();
+
+  chassis.pid_turn_set(180, 90);
+  chassis.pid_wait();
+
+  chassis.pid_drive_set(-14, 80);
+  chassis.pid_wait();
+
+  chassis.pid_drive_set(4_in, 120);
+  chassis.pid_wait();
+
+  chassis.pid_drive_set(-6,100);
+  chassis.pid_wait();
+
+  chassis.pid_drive_set(4, 80);
+  chassis.pid_wait();
+}

@@ -80,7 +80,7 @@ void initialize() {
 
   // Autonomous Selector using LLEMU
   ez::as::auton_selector.autons_add({
-      {"Quadrant Line Pin Auton 2 \n alliance Goal on Left", blue_leftMid},
+      {"Toggle only", W_Mill},
       {"Quadrant Line Pin Auton 1 \n alliance Goal on Right", red_rightRightMid},
       {"Quadrant Line Pin Auton 2 \n Goal on Left", blue_leftMid},
       {"Skills 3", skills_attempt3_entire},
@@ -289,7 +289,7 @@ void opcontrol() {
       bool liftVar = true;
       lift.move(127);
     } 
-    else if (master.get_digital(DIGITAL_R1)) {
+    else if (master.get_digital(DIGITAL_L2)) {
       bool liftVar = true;
       lift.move(-127);
     } 
@@ -321,7 +321,7 @@ void opcontrol() {
       //FIX THIS
     }
 
-    claw.button_toggle(master.get_digital(DIGITAL_L2));
+    claw.button_toggle(master.get_digital(DIGITAL_R1));
     
     doinker.button_toggle(master.get_digital(DIGITAL_UP));
 
